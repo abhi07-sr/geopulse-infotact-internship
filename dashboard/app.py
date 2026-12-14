@@ -4,7 +4,6 @@ Provides an interactive Python BI layer for geospatial exploratory data analysis
 cannibalization sensitivity analysis, and 3D H3 hexagonal footfall rendering.
 """
 
-import os
 import json
 import duckdb
 import pandas as pd

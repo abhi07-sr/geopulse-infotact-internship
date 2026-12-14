@@ -7,7 +7,6 @@ Performs data integrity tests (not_null, unique, value checks) and logs results.
 import os
 import time
 import duckdb
-import pandas as pd
 
 
 def execute_dbt_pipeline(

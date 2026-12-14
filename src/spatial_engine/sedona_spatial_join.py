@@ -4,12 +4,10 @@ Enterprise-scale implementation for distributed computing clusters (AWS EMR / Da
 Executes ST_Buffer (500m catchment) and ST_Intersects joins over tens of millions of GPS pings.
 """
 
-import sys
 import os
 
 try:
     from pyspark.sql import SparkSession
-    from pyspark.sql.functions import col, expr, to_timestamp, hour, date_trunc
     from sedona.register import SedonaRegistrator
     from sedona.utils import SedonaKryoRegistrator, KryoSerializer
 except ImportError:

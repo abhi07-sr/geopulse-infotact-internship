@@ -8,7 +8,6 @@ Produces production tables for dbt modeling and Kepler.gl visualization.
 import os
 import time
 import duckdb
-import pandas as pd
 
 
 def run_spatial_engine(

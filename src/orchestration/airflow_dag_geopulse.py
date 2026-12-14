@@ -14,7 +14,6 @@ try:
     from airflow import DAG
     from airflow.operators.bash import BashOperator
     from airflow.operators.python import PythonOperator
-    from airflow.utils.dates import days_ago
 except ImportError:
     # Airflow placeholder classes for environments without Airflow daemon
     class DAG:

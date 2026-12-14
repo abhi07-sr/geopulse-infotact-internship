@@ -9,10 +9,9 @@ import os
 import argparse
 import random
 import datetime
-import math
 import numpy as np
 import pandas as pd
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any
 
 from stores_config import STORES_METADATA, MOBILITY_ANCHORS
 
